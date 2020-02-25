@@ -1,0 +1,1 @@
+This project started as a first endeavor into knee mechanics and ligament forces. The first part is about incorporating a knee ligament model (Stanev et al) into a generic Opensim model (Hamner et al).
